@@ -8,12 +8,16 @@
 - Upload ảnh thật từ máy.
 - AI phân tích ảnh đã upload.
 - AI tự search nội dung công khai để lấy insight chung.
+- Lọc kết quả search rác như code đồ án, bán buôn, rao vặt tổng hợp; ưu tiên nguồn có tín hiệu bán hàng thật như inbox, feedback, size, outfit.
+- Đọc nội dung trang công khai khi truy cập được để lấy mẫu cách viết, thay vì chỉ dùng tiêu đề/snippet.
 - Viết bài đăng/caption hoàn chỉnh bằng cách kết hợp search nội dung công khai và ngữ cảnh ảnh đã upload.
 - AI đề xuất thêm từ khóa search theo sản phẩm, khách hàng mục tiêu và nền tảng.
 - Chọn nguồn search: DuckDuckGo mặc định hoặc Google Programmable Search API.
 - Tạo kế hoạch đăng bài 7 ngày.
+- Xem kế hoạch dưới dạng bảng content calendar: slot trong tuần, trụ cột nội dung, mục tiêu, định dạng và KPI.
 - Duyệt và lưu bài vào lịch nội dung.
 - Chỉnh lại bài đã duyệt.
+- Xem trước bài đăng theo giao diện mô phỏng feed Facebook với avatar, caption, ảnh, reaction, bình luận và chia sẻ.
 - Xuất lịch dạng CSV, JSON hoặc Markdown.
 
 Ứng dụng không tạo ảnh, không tạo video và không tự đăng bài.

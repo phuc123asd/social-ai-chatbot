@@ -3,3 +3,4 @@ ollama
 ddgs
 requests
 pillow
+beautifulsoup4
